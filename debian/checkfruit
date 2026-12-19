@@ -1,0 +1,14 @@
+#!/bin/bash
+
+if [ ! -e "share-patchsamba/fruit.so" ]; then
+  echo "Error: share-patchsamba/fruit.so not found. Please copy fruit.so to share-patchsamba/ first."
+  exit 1
+fi
+
+binarch=$(arch | sed 's/_/-/')
+check=$(file -b share-patchsamba/fruit.so | grep -qo "$binarch" && echo "yes" || echo "no")
+if [ "$check" = "no" ]; then
+  echo "Error: share-patchsamba/fruit.so is not compatible with current architecture $binarch. Please copy the correct fruit.so to share-patchsamba/ first."
+  exit 1
+fi
+

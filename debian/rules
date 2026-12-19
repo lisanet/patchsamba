@@ -1,0 +1,17 @@
+#!/usr/bin/make -f
+# See debhelper(7) for documentation.
+
+%:
+	dh $@
+
+override_dh_dwz:
+
+override_dh_makeshlibs:
+
+override_dh_shlibdeps:
+
+override_dh_auto_build:
+	./debian/checkfruit
+	dh_auto_build
+
+

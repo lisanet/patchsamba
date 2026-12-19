@@ -1,0 +1,3 @@
+patchsamba usr/bin/
+99patchsamba etc/apt/apt.conf.d/
+share-patchsamba/* usr/share/patchsamba/

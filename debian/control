@@ -1,0 +1,15 @@
+Source: patchsamba
+Section: utils
+Priority: optional
+Maintainer: Simone Karin Lehmann
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
+
+Package: patchsamba
+Architecture: amd64 arm64
+Depends: ${misc:Depends}, curl, jq, 
+Description: Patched vfs fruit.so for samba
+  patched version of samba's vfs fruit module to fix a bug when using 
+  fruit:nfs_aces = no
+  And fruit:nfs_aces is now a share option.
+

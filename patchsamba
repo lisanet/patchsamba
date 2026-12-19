@@ -15,7 +15,7 @@ function samba_fruit_nfsaces()
       echo "*** WARNING: fruit module must be recompiled for current samba version $current"
       return
     fi
-    echo "Use fruit module with nfs_aces share support"
+    echo "Installing fruit module with nfs_aces share support"
     sudo cp "$data/fruit.so" /usr/lib/${march}-linux-gnu/samba/vfs/fruit.so
     sudo systemctl restart smbd
   fi
